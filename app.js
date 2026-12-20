@@ -1,5 +1,5 @@
 /**
- * CodeDesk — Redeem Code Hub (Hinglish Public Edition)
+ * FreeRedeemHub — Free Redeem Code Hub (Hinglish Public Edition)
  *
  * Naye codes add, edit ya expired mark karne ke liye niche REDEEM_CODES array update karein,
  * aur updated folder dubara apni hosting (e.g. Netlify Drop) par upload kar dein.
